@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:kr_srs/ui/home/widgets/profile_header.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -6,11 +7,15 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('KR SRS'),
-      ),
-      body: const Center(
-        child: Text('Welcome to KR SRS'),
+      body: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            children: [
+              const ProfileHeader(),
+            ],
+          ),
+        ),
       ),
     );
   }
