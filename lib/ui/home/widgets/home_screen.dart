@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:kr_srs/ui/home/widgets/profile_header.dart';
+import 'package:kr_srs/ui/home/widgets/learn_card.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -11,8 +12,11 @@ class HomeScreen extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.all(16),
           child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               const ProfileHeader(),
+              const SizedBox(height: 24),
+              const LearnCard(),
             ],
           ),
         ),
