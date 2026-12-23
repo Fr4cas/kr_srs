@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:kr_srs/ui/home/widgets/home_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -19,22 +20,6 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
       ),
       home: const HomeScreen(),
-    );
-  }
-}
-
-class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('KR SRS'),
-      ),
-      body: const Center(
-        child: Text('Welcome to KR SRS'),
-      ),
     );
   }
 }
