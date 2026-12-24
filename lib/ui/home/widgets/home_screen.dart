@@ -11,21 +11,23 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              const ProfileHeader(),
-              const SizedBox(height: 24),
-              const LearnCard(),
-              const SizedBox(height: 24),
-              const ReviewCard(),
-              const SizedBox(height: 12),
-              const StreakCard(),
-            ],
+        child: SingleChildScrollView(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                const ProfileHeader(),
+                const SizedBox(height: 24),
+                const LearnCard(),
+                const SizedBox(height: 24),
+                const ReviewCard(),
+                const SizedBox(height: 12),
+                const StreakCard(),
+              ],
+            ),
           ),
-        ),
+        )
       ),
     );
   }
