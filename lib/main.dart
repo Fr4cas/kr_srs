@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:kr_srs/ui/home/widgets/home_screen.dart';
+import 'package:kr_srs/ui/core/ui/main_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -19,7 +19,7 @@ class MyApp extends StatelessWidget {
         ),
         useMaterial3: true,
       ),
-      home: const HomeScreen(),
+      home: const MainScreen(),
     );
   }
 }
