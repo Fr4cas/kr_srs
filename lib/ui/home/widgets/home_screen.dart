@@ -4,6 +4,7 @@ import 'package:kr_srs/ui/home/widgets/learn_card.dart';
 import 'package:kr_srs/ui/home/widgets/review_card.dart';
 import 'package:kr_srs/ui/home/widgets/streak_card.dart';
 import 'package:kr_srs/ui/home/widgets/forecast_card.dart';
+import 'package:kr_srs/ui/home/widgets/progress_card.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -27,6 +28,8 @@ class HomeScreen extends StatelessWidget {
                 const StreakCard(),
                 const SizedBox(height: 12),
                 const ForecastCard(),
+                const SizedBox(height: 12),
+                const ProgressCard(),
               ],
             ),
           ),
